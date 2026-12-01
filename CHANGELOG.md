@@ -67,3 +67,7 @@
 ### Calendario — 2026-11-06
 
 - Ampliados los horarios verificados con 110 partidos de las jornadas 10–20, hasta el 7 de enero de 2027.
+
+### Calendario — 2026-12-01
+
+- Treinta horarios oficiales de jornadas 21–23 incorporados, hasta el 1 de febrero de 2027, contrastados con FPL.

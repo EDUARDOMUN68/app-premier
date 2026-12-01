@@ -53,3 +53,5 @@ Pulsa un partido de Jornada o Por día para abrir Alineaciones, Resumen y Estad�
 ### Detalle 0.4.1
 
 Jornada y Por día abren Resumen por defecto. Goles destacados en verde y cambios en lila, con iconos y etiquetas de entrada/salida. Tarjetas con tonos propios; superficies claras y texto oscuro. Alineaciones y Estadísticas permanecen accesibles.
+
+Calendario ampliado el 1 de diciembre: jornadas 21–23, hasta el 1 de febrero de 2027, verificadas con el anuncio oficial 4764482 y FPL.

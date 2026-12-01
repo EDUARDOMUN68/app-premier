@@ -1,6 +1,6 @@
 {
   "source": "https://www.premierleague.com/en/news/4688862/fixture-amendments-for-premier-league-matches-in-october-and-november",
-  "verifiedOn": "2026-11-06",
+  "verifiedOn": "2026-12-01",
   "fixtures": [
     {
       "id": 51,
@@ -1051,6 +1051,216 @@
       "away": 17,
       "kickoff": "2027-01-07T20:00:00Z",
       "round": 20
+    },
+    {
+      "id": 205,
+      "home": 7,
+      "away": 9,
+      "kickoff": "2027-01-16T12:30:00Z",
+      "round": 21
+    },
+    {
+      "id": 204,
+      "home": 6,
+      "away": 20,
+      "kickoff": "2027-01-16T15:00:00Z",
+      "round": 21
+    },
+    {
+      "id": 206,
+      "home": 11,
+      "away": 1,
+      "kickoff": "2027-01-16T15:00:00Z",
+      "round": 21
+    },
+    {
+      "id": 207,
+      "home": 14,
+      "away": 8,
+      "kickoff": "2027-01-16T15:00:00Z",
+      "round": 21
+    },
+    {
+      "id": 208,
+      "home": 15,
+      "away": 18,
+      "kickoff": "2027-01-16T15:00:00Z",
+      "round": 21
+    },
+    {
+      "id": 209,
+      "home": 17,
+      "away": 10,
+      "kickoff": "2027-01-16T15:00:00Z",
+      "round": 21
+    },
+    {
+      "id": 201,
+      "home": 2,
+      "away": 16,
+      "kickoff": "2027-01-16T17:30:00Z",
+      "round": 21
+    },
+    {
+      "id": 202,
+      "home": 3,
+      "away": 12,
+      "kickoff": "2027-01-17T14:00:00Z",
+      "round": 21
+    },
+    {
+      "id": 210,
+      "home": 19,
+      "away": 13,
+      "kickoff": "2027-01-17T16:30:00Z",
+      "round": 21
+    },
+    {
+      "id": 203,
+      "home": 4,
+      "away": 5,
+      "kickoff": "2027-01-18T20:00:00Z",
+      "round": 21
+    },
+    {
+      "id": 215,
+      "home": 10,
+      "away": 2,
+      "kickoff": "2027-01-23T15:00:00Z",
+      "round": 22
+    },
+    {
+      "id": 216,
+      "home": 12,
+      "away": 11,
+      "kickoff": "2027-01-23T15:00:00Z",
+      "round": 22
+    },
+    {
+      "id": 211,
+      "home": 1,
+      "away": 17,
+      "kickoff": "2027-01-23T17:30:00Z",
+      "round": 22
+    },
+    {
+      "id": 212,
+      "home": 5,
+      "away": 15,
+      "kickoff": "2027-01-23T20:00:00Z",
+      "round": 22
+    },
+    {
+      "id": 213,
+      "home": 8,
+      "away": 19,
+      "kickoff": "2027-01-24T14:00:00Z",
+      "round": 22
+    },
+    {
+      "id": 214,
+      "home": 9,
+      "away": 4,
+      "kickoff": "2027-01-24T14:00:00Z",
+      "round": 22
+    },
+    {
+      "id": 219,
+      "home": 18,
+      "away": 3,
+      "kickoff": "2027-01-24T14:00:00Z",
+      "round": 22
+    },
+    {
+      "id": 220,
+      "home": 20,
+      "away": 7,
+      "kickoff": "2027-01-24T14:00:00Z",
+      "round": 22
+    },
+    {
+      "id": 218,
+      "home": 16,
+      "away": 14,
+      "kickoff": "2027-01-24T16:30:00Z",
+      "round": 22
+    },
+    {
+      "id": 217,
+      "home": 13,
+      "away": 6,
+      "kickoff": "2027-01-25T20:00:00Z",
+      "round": 22
+    },
+    {
+      "id": 227,
+      "home": 14,
+      "away": 9,
+      "kickoff": "2027-01-30T12:30:00Z",
+      "round": 23
+    },
+    {
+      "id": 221,
+      "home": 2,
+      "away": 12,
+      "kickoff": "2027-01-30T15:00:00Z",
+      "round": 23
+    },
+    {
+      "id": 229,
+      "home": 17,
+      "away": 5,
+      "kickoff": "2027-01-30T15:00:00Z",
+      "round": 23
+    },
+    {
+      "id": 224,
+      "home": 6,
+      "away": 18,
+      "kickoff": "2027-01-30T17:30:00Z",
+      "round": 23
+    },
+    {
+      "id": 222,
+      "home": 3,
+      "away": 10,
+      "kickoff": "2027-01-31T14:00:00Z",
+      "round": 23
+    },
+    {
+      "id": 225,
+      "home": 7,
+      "away": 13,
+      "kickoff": "2027-01-31T14:00:00Z",
+      "round": 23
+    },
+    {
+      "id": 226,
+      "home": 11,
+      "away": 8,
+      "kickoff": "2027-01-31T14:00:00Z",
+      "round": 23
+    },
+    {
+      "id": 230,
+      "home": 19,
+      "away": 20,
+      "kickoff": "2027-01-31T14:00:00Z",
+      "round": 23
+    },
+    {
+      "id": 228,
+      "home": 15,
+      "away": 1,
+      "kickoff": "2027-01-31T16:30:00Z",
+      "round": 23
+    },
+    {
+      "id": 223,
+      "home": 4,
+      "away": 16,
+      "kickoff": "2027-02-01T20:00:00Z",
+      "round": 23
     }
   ],
   "sources": [
@@ -1059,6 +1269,7 @@
     "https://www.premierleague.com/en/news/4743152",
     "https://www.premierleague.com/en/news/4713230",
     "https://www.premierleague.com/en/news/4756414",
-    "https://www.premierleague.com/en/news/4675097/all-380-fixtures-for-season-2026-27"
+    "https://www.premierleague.com/en/news/4675097/all-380-fixtures-for-season-2026-27",
+    "https://www.premierleague.com/en/news/4764482"
   ]
 }
