@@ -1,6 +1,6 @@
 {
   "version": "0.4.1",
-  "updatedAt": "2026-12-03T19:36:33.031736+00:00",
+  "updatedAt": "2026-12-04T10:18:50.787109+00:00",
   "source": "https://fantasy.premierleague.com/api/",
   "confirmationSource": "https://www.premierleague.com/en/news/4688862/fixture-amendments-for-premier-league-matches-in-october-and-november",
   "teams": [
@@ -1677,8 +1677,7 @@
       "status": "finished",
       "minutes": 90,
       "homeScore": 2,
-      "awayScore": 0,
-      "resultConfirmedBy": "https://sdp-prem-prod.premier-league-prod.pulselive.com/api/v5/competitions/8/seasons/2026/standings"
+      "awayScore": 0
     },
     {
       "id": 124,
@@ -1691,8 +1690,7 @@
       "status": "finished",
       "minutes": 90,
       "homeScore": 2,
-      "awayScore": 1,
-      "resultConfirmedBy": "https://sdp-prem-prod.premier-league-prod.pulselive.com/api/v5/competitions/8/seasons/2026/standings"
+      "awayScore": 1
     },
     {
       "id": 126,
@@ -1705,8 +1703,7 @@
       "status": "finished",
       "minutes": 90,
       "homeScore": 1,
-      "awayScore": 1,
-      "resultConfirmedBy": "https://sdp-prem-prod.premier-league-prod.pulselive.com/api/v5/competitions/8/seasons/2026/standings"
+      "awayScore": 1
     },
     {
       "id": 127,
@@ -1719,8 +1716,7 @@
       "status": "finished",
       "minutes": 90,
       "homeScore": 2,
-      "awayScore": 1,
-      "resultConfirmedBy": "https://sdp-prem-prod.premier-league-prod.pulselive.com/api/v5/competitions/8/seasons/2026/standings"
+      "awayScore": 1
     },
     {
       "id": 128,
@@ -1733,8 +1729,7 @@
       "status": "finished",
       "minutes": 90,
       "homeScore": 2,
-      "awayScore": 0,
-      "resultConfirmedBy": "https://sdp-prem-prod.premier-league-prod.pulselive.com/api/v5/competitions/8/seasons/2026/standings"
+      "awayScore": 0
     },
     {
       "id": 121,
@@ -1747,8 +1742,7 @@
       "status": "finished",
       "minutes": 90,
       "homeScore": 2,
-      "awayScore": 1,
-      "resultConfirmedBy": "https://sdp-prem-prod.premier-league-prod.pulselive.com/api/v5/competitions/8/seasons/2026/standings"
+      "awayScore": 1
     },
     {
       "id": 122,
@@ -1761,8 +1755,7 @@
       "status": "finished",
       "minutes": 90,
       "homeScore": 0,
-      "awayScore": 0,
-      "resultConfirmedBy": "https://sdp-prem-prod.premier-league-prod.pulselive.com/api/v5/competitions/8/seasons/2026/standings"
+      "awayScore": 0
     },
     {
       "id": 123,
@@ -1775,8 +1768,7 @@
       "status": "finished",
       "minutes": 90,
       "homeScore": 1,
-      "awayScore": 1,
-      "resultConfirmedBy": "https://sdp-prem-prod.premier-league-prod.pulselive.com/api/v5/competitions/8/seasons/2026/standings"
+      "awayScore": 1
     },
     {
       "id": 129,
@@ -1789,8 +1781,7 @@
       "status": "finished",
       "minutes": 90,
       "homeScore": 2,
-      "awayScore": 1,
-      "resultConfirmedBy": "https://sdp-prem-prod.premier-league-prod.pulselive.com/api/v5/competitions/8/seasons/2026/standings"
+      "awayScore": 1
     },
     {
       "id": 130,
@@ -1800,10 +1791,10 @@
       "away": 10,
       "kickoff": "2026-12-03T20:00:00Z",
       "confirmed": true,
-      "status": "scheduled",
-      "minutes": 0,
-      "homeScore": null,
-      "awayScore": null
+      "status": "finished",
+      "minutes": 90,
+      "homeScore": 1,
+      "awayScore": 1
     },
     {
       "id": 134,
@@ -5137,8 +5128,19 @@
         "pts": 20
       },
       {
-        "name": "Chelsea",
+        "name": "Tottenham Hotspur",
         "position": 8,
+        "p": 13,
+        "w": 5,
+        "d": 4,
+        "l": 4,
+        "gf": 15,
+        "ga": 12,
+        "pts": 19
+      },
+      {
+        "name": "Chelsea",
+        "position": 9,
         "p": 13,
         "w": 6,
         "d": 1,
@@ -5149,7 +5151,7 @@
       },
       {
         "name": "Newcastle United",
-        "position": 9,
+        "position": 10,
         "p": 13,
         "w": 5,
         "d": 4,
@@ -5160,24 +5162,13 @@
       },
       {
         "name": "Hull City",
-        "position": 10,
+        "position": 11,
         "p": 13,
         "w": 4,
         "d": 6,
         "l": 3,
         "gf": 17,
         "ga": 14,
-        "pts": 18
-      },
-      {
-        "name": "Tottenham Hotspur",
-        "position": 11,
-        "p": 12,
-        "w": 5,
-        "d": 3,
-        "l": 4,
-        "gf": 14,
-        "ga": 11,
         "pts": 18
       },
       {
@@ -5225,8 +5216,19 @@
         "pts": 13
       },
       {
-        "name": "Ipswich Town",
+        "name": "Fulham",
         "position": 16,
+        "p": 13,
+        "w": 2,
+        "d": 6,
+        "l": 5,
+        "gf": 13,
+        "ga": 16,
+        "pts": 12
+      },
+      {
+        "name": "Ipswich Town",
+        "position": 17,
         "p": 13,
         "w": 3,
         "d": 3,
@@ -5234,17 +5236,6 @@
         "gf": 17,
         "ga": 26,
         "pts": 12
-      },
-      {
-        "name": "Fulham",
-        "position": 17,
-        "p": 12,
-        "w": 2,
-        "d": 5,
-        "l": 5,
-        "gf": 12,
-        "ga": 15,
-        "pts": 11
       },
       {
         "name": "Sunderland",
@@ -5281,7 +5272,7 @@
       }
     ],
     "source": "https://sdp-prem-prod.premier-league-prod.pulselive.com/api/v5/competitions/8/seasons/2026/standings",
-    "updatedAt": "2026-12-03T19:36:33.205729+00:00",
+    "updatedAt": "2026-12-04T10:18:50.964571+00:00",
     "baseline": {
       "1": [
         3,
@@ -5797,6 +5788,10 @@
       ],
       "129": [
         2,
+        1
+      ],
+      "130": [
+        1,
         1
       ]
     }
