@@ -1,6 +1,6 @@
 {
   "version": "0.4.1",
-  "updatedAt": "2026-12-07T02:38:18.585499+00:00",
+  "updatedAt": "2026-12-07T13:43:17.276085+00:00",
   "source": "https://fantasy.premierleague.com/api/",
   "confirmationSource": "https://www.premierleague.com/en/news/4688862/fixture-amendments-for-premier-league-matches-in-october-and-november",
   "teams": [
@@ -1807,8 +1807,7 @@
       "status": "finished",
       "minutes": 90,
       "homeScore": 3,
-      "awayScore": 0,
-      "resultConfirmedBy": "https://sdp-prem-prod.premier-league-prod.pulselive.com/api/v5/competitions/8/seasons/2026/standings"
+      "awayScore": 0
     },
     {
       "id": 131,
@@ -1821,8 +1820,7 @@
       "status": "finished",
       "minutes": 90,
       "homeScore": 3,
-      "awayScore": 3,
-      "resultConfirmedBy": "https://sdp-prem-prod.premier-league-prod.pulselive.com/api/v5/competitions/8/seasons/2026/standings"
+      "awayScore": 3
     },
     {
       "id": 132,
@@ -1835,8 +1833,7 @@
       "status": "finished",
       "minutes": 90,
       "homeScore": 0,
-      "awayScore": 2,
-      "resultConfirmedBy": "https://sdp-prem-prod.premier-league-prod.pulselive.com/api/v5/competitions/8/seasons/2026/standings"
+      "awayScore": 2
     },
     {
       "id": 136,
@@ -1849,8 +1846,7 @@
       "status": "finished",
       "minutes": 90,
       "homeScore": 2,
-      "awayScore": 1,
-      "resultConfirmedBy": "https://sdp-prem-prod.premier-league-prod.pulselive.com/api/v5/competitions/8/seasons/2026/standings"
+      "awayScore": 1
     },
     {
       "id": 137,
@@ -1863,8 +1859,7 @@
       "status": "finished",
       "minutes": 90,
       "homeScore": 3,
-      "awayScore": 1,
-      "resultConfirmedBy": "https://sdp-prem-prod.premier-league-prod.pulselive.com/api/v5/competitions/8/seasons/2026/standings"
+      "awayScore": 1
     },
     {
       "id": 139,
@@ -1877,8 +1872,7 @@
       "status": "finished",
       "minutes": 90,
       "homeScore": 0,
-      "awayScore": 0,
-      "resultConfirmedBy": "https://sdp-prem-prod.premier-league-prod.pulselive.com/api/v5/competitions/8/seasons/2026/standings"
+      "awayScore": 0
     },
     {
       "id": 133,
@@ -1891,8 +1885,7 @@
       "status": "finished",
       "minutes": 90,
       "homeScore": 1,
-      "awayScore": 1,
-      "resultConfirmedBy": "https://sdp-prem-prod.premier-league-prod.pulselive.com/api/v5/competitions/8/seasons/2026/standings"
+      "awayScore": 1
     },
     {
       "id": 135,
@@ -1905,8 +1898,7 @@
       "status": "finished",
       "minutes": 90,
       "homeScore": 2,
-      "awayScore": 2,
-      "resultConfirmedBy": "https://sdp-prem-prod.premier-league-prod.pulselive.com/api/v5/competitions/8/seasons/2026/standings"
+      "awayScore": 2
     },
     {
       "id": 138,
@@ -1919,8 +1911,7 @@
       "status": "finished",
       "minutes": 90,
       "homeScore": 0,
-      "awayScore": 1,
-      "resultConfirmedBy": "https://sdp-prem-prod.premier-league-prod.pulselive.com/api/v5/competitions/8/seasons/2026/standings"
+      "awayScore": 1
     },
     {
       "id": 140,
@@ -1933,8 +1924,7 @@
       "status": "finished",
       "minutes": 90,
       "homeScore": 1,
-      "awayScore": 1,
-      "resultConfirmedBy": "https://sdp-prem-prod.premier-league-prod.pulselive.com/api/v5/competitions/8/seasons/2026/standings"
+      "awayScore": 1
     },
     {
       "id": 145,
@@ -5282,7 +5272,7 @@
       }
     ],
     "source": "https://sdp-prem-prod.premier-league-prod.pulselive.com/api/v5/competitions/8/seasons/2026/standings",
-    "updatedAt": "2026-12-07T02:38:18.724703+00:00",
+    "updatedAt": "2026-12-07T13:43:17.466493+00:00",
     "baseline": {
       "1": [
         3,
